@@ -1,0 +1,1 @@
+When the bug only happens sometimes, stop guessing and log the inputs — the flaky one always confesses once you write down what it did.
